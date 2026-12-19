@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.mlops-registry/
+backend_py/__pycache__/
+backend_py/*/__pycache__/
+backend_py/data/
+*.pyc
+*.db
+

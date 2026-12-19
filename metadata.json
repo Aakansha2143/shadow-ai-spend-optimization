@@ -1,0 +1,8 @@
+{
+  "name": "ClearSpend",
+  "description": "Simple, real-time company AI spending tracker, ERP invoice sync, and data privacy guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
